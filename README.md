@@ -124,30 +124,7 @@ java -jar target/tree.jar --help
 | `-h` / `--help` | Print help and exit                            |
 
 ---
-
-## How to Push to GitHub
-
-```bash
-# Inside the project folder
-
-# 1. Initialize git (skip if already done)
-git init
-
-# 2. Stage all files
-git add .
-
-# 3. Commit
-git commit -m "Initial commit: Java implementation of Linux tree command"
-
-# 4. Create a repo on GitHub (github.com → New repository)
-#    Then link it:
-git remote add origin https://github.com/<your-username>/linux-tree-java.git
-
-# 5. Push
-git push -u origin main
-```
-
----
+<img width="865" height="663" alt="image" src="https://github.com/user-attachments/assets/e6fb1aa0-aa36-45ba-b8df-10cfcfebaacc" />
 
 ## How It Works (Design)
 
